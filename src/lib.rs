@@ -144,19 +144,16 @@ impl Default for HumanHasher<'static, 'static> {
 }
 
 #[inline]
-#[must_use]
 pub fn humanize(data: &[u8]) -> Result<String, Error> {
     DEFAULT_HASHER.humanize(data)
 }
 
 #[inline]
-#[must_use]
 pub fn new_uuid4() -> Result<(Uuid, String), Error> {
     DEFAULT_HASHER.new_uuid4()
 }
 
 #[inline]
-#[must_use]
 pub fn new_uuid7() -> Result<(Uuid, String), Error> {
     DEFAULT_HASHER.new_uuid7()
 }
